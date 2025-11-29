@@ -1,0 +1,271 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1760591529583,1395,SC1_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,5664,477,1,1,null,0,1048,1068
+1760591530628,1395,/actions/Catalog.action-104,200,,Thread Group 1-1,text,true,,5664,477,1,1,https://petstore.octoperf.com/actions/Catalog.action,1395,0,1068
+1760591532027,267,SC2_Click on Sign In,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4093,612,1,1,null,0,1004,0
+1760591533031,267,/actions/Account.action-123,200,,Thread Group 1-1,text,true,,4093,612,1,1,https://petstore.octoperf.com/actions/Account.action?signonForm=,267,0,0
+1760591533298,867,SC3_Enter_Credintals,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-1,,true,,10512,2200,1,1,null,0,2019,0
+1760591534308,518,/actions/Account.action-127,200,,Thread Group 1-1,text,true,,5371,1588,1,1,https://petstore.octoperf.com/actions/Catalog.action,261,0,0
+1760591534308,261,/actions/Account.action-127-0,302,,Thread Group 1-1,,true,,230,888,1,1,https://petstore.octoperf.com/actions/Account.action,261,0,0
+1760591534571,255,/actions/Account.action-127-1,200,,Thread Group 1-1,text,true,,5141,700,1,1,https://petstore.octoperf.com/actions/Catalog.action,251,0,0
+1760591535835,349,/actions/Catalog.action-128,200,,Thread Group 1-1,text,true,,5141,612,1,1,https://petstore.octoperf.com/actions/Catalog.action,348,0,0
+1760591536185,361,SC4_CLick_on_category,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4065,630,1,1,null,0,1086,0
+1760591537270,361,/actions/Catalog.action-129,200,,Thread Group 1-1,text,true,,4065,630,1,1,https://petstore.octoperf.com/actions/Catalog.action?viewCategory=&categoryId=FISH,361,0,0
+1760591537632,414,SC5_click_on_product,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4256,662,1,1,null,0,1025,0
+1760591538657,414,/actions/Catalog.action-130,200,,Thread Group 1-1,text,true,,4256,662,1,1,https://petstore.octoperf.com/actions/Catalog.action?viewProduct=&productId=FI-FW-02,414,0,0
+1760591539072,250,SC6_Click_on_Add_to_cart,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4812,665,1,1,null,0,1014,0
+1760591540086,250,/actions/Cart.action-131,200,,Thread Group 1-1,text,true,,4812,665,1,1,https://petstore.octoperf.com/actions/Cart.action?addItemToCart=&workingItemId=EST-21,250,0,0
+1760591540337,275,SC7_Click_on_Proceded_to_check_out,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,5537,644,1,1,null,0,1010,0
+1760591541347,275,/actions/Order.action-132,200,,Thread Group 1-1,text,true,,5537,644,1,1,https://petstore.octoperf.com/actions/Order.action?newOrderForm=,274,0,0
+1760591541623,280,SC8_Enter_Payment_details,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4644,1122,1,1,null,0,1001,0
+1760591542624,280,/actions/Order.action-133,200,,Thread Group 1-1,text,true,,4644,1122,1,1,https://petstore.octoperf.com/actions/Order.action,279,0,0
+1760591542905,437,SC9_Click_on_confirm,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,5344,621,1,1,null,0,1013,0
+1760591543917,437,/actions/Order.action-134,200,,Thread Group 1-1,text,true,,5344,621,1,1,https://petstore.octoperf.com/actions/Order.action?newOrder=&confirmed=true,436,0,0
+1760591544354,910,SC10_signout,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-1,,true,,10251,1878,1,1,null,0,2015,0
+1760591545366,581,/actions/Account.action-135,200,,Thread Group 1-1,text,true,,5278,1255,1,1,https://petstore.octoperf.com/actions/Catalog.action,253,0,0
+1760591545366,253,/actions/Account.action-135-0,302,,Thread Group 1-1,,true,,230,632,1,1,https://petstore.octoperf.com/actions/Account.action?signoff=,253,0,0
+1760591545619,328,/actions/Account.action-135-1,200,,Thread Group 1-1,text,true,,5048,623,1,1,https://petstore.octoperf.com/actions/Catalog.action,327,0,0
+1760591546950,329,/actions/Catalog.action-136,200,,Thread Group 1-1,text,true,,4973,623,1,1,https://petstore.octoperf.com/actions/Catalog.action,328,0,0
+1760591548291,6,Debug Sampler,200,OK,Thread Group 1-1,text,true,,1160,0,1,1,null,0,0,0
+1760591548298,319,SC1_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4973,530,1,1,null,0,1004,0
+1760591549301,319,/actions/Catalog.action-104,200,,Thread Group 1-1,text,true,,4973,530,1,1,https://petstore.octoperf.com/actions/Catalog.action,318,0,0
+1760591549621,421,SC2_Click on Sign In,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4095,612,1,1,null,0,1016,0
+1760591550637,421,/actions/Account.action-123,200,,Thread Group 1-1,text,true,,4095,612,1,1,https://petstore.octoperf.com/actions/Account.action?signonForm=,421,0,0
+1760591551058,1028,SC3_Enter_Credintals,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-1,,true,,10512,2200,1,1,null,0,2014,0
+1760591552069,588,/actions/Account.action-127,200,,Thread Group 1-1,text,true,,5371,1588,1,1,https://petstore.octoperf.com/actions/Catalog.action,265,0,0
+1760591552069,265,/actions/Account.action-127-0,302,,Thread Group 1-1,,true,,230,888,1,1,https://petstore.octoperf.com/actions/Account.action,265,0,0
+1760591552335,322,/actions/Account.action-127-1,200,,Thread Group 1-1,text,true,,5141,700,1,1,https://petstore.octoperf.com/actions/Catalog.action,321,0,0
+1760591553660,440,/actions/Catalog.action-128,200,,Thread Group 1-1,text,true,,5141,612,1,1,https://petstore.octoperf.com/actions/Catalog.action,439,0,0
+1760591554101,368,SC4_CLick_on_category,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4349,630,1,1,null,0,1087,0
+1760591555188,368,/actions/Catalog.action-129,200,,Thread Group 1-1,text,true,,4349,630,1,1,https://petstore.octoperf.com/actions/Catalog.action?viewCategory=&categoryId=DOGS,367,0,0
+1760591555556,408,SC5_click_on_product,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4263,662,1,1,null,0,1036,0
+1760591556591,408,/actions/Catalog.action-130,200,,Thread Group 1-1,text,true,,4263,662,1,1,https://petstore.octoperf.com/actions/Catalog.action?viewProduct=&productId=K9-CW-01,408,0,0
+1760591557000,433,SC6_Click_on_Add_to_cart,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4817,665,1,1,null,0,1004,0
+1760591558004,433,/actions/Cart.action-131,200,,Thread Group 1-1,text,true,,4817,665,1,1,https://petstore.octoperf.com/actions/Cart.action?addItemToCart=&workingItemId=EST-26,433,0,0
+1760591558438,427,SC7_Click_on_Proceded_to_check_out,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,5537,644,1,1,null,0,1013,0
+1760591559450,427,/actions/Order.action-132,200,,Thread Group 1-1,text,true,,5537,644,1,1,https://petstore.octoperf.com/actions/Order.action?newOrderForm=,427,0,0
+1760591559878,411,SC8_Enter_Payment_details,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4644,1122,1,1,null,0,1012,0
+1760591560889,411,/actions/Order.action-133,200,,Thread Group 1-1,text,true,,4644,1122,1,1,https://petstore.octoperf.com/actions/Order.action,411,0,0
+1760591561302,449,SC9_Click_on_confirm,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,5349,621,1,1,null,0,1002,0
+1760591562303,449,/actions/Order.action-134,200,,Thread Group 1-1,text,true,,5349,621,1,1,https://petstore.octoperf.com/actions/Order.action?newOrder=&confirmed=true,449,0,0
+1760591562753,1012,SC10_signout,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-1,,true,,10251,1878,1,1,null,0,2025,0
+1760591563765,573,/actions/Account.action-135,200,,Thread Group 1-1,text,true,,5278,1255,1,1,https://petstore.octoperf.com/actions/Catalog.action,250,0,0
+1760591563765,250,/actions/Account.action-135-0,302,,Thread Group 1-1,,true,,230,632,1,1,https://petstore.octoperf.com/actions/Account.action?signoff=,250,0,0
+1760591564016,322,/actions/Account.action-135-1,200,,Thread Group 1-1,text,true,,5048,623,1,1,https://petstore.octoperf.com/actions/Catalog.action,321,0,0
+1760591565351,439,/actions/Catalog.action-136,200,,Thread Group 1-1,text,true,,4973,623,1,1,https://petstore.octoperf.com/actions/Catalog.action,438,0,0
+1760591566794,1,Debug Sampler,200,OK,Thread Group 1-1,text,true,,1160,0,1,1,null,0,0,0
+1760591566795,386,SC1_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4973,530,1,1,null,0,1011,0
+1760591567805,386,/actions/Catalog.action-104,200,,Thread Group 1-1,text,true,,4973,530,1,1,https://petstore.octoperf.com/actions/Catalog.action,386,0,0
+1760591568193,429,SC2_Click on Sign In,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4093,612,1,1,null,0,1008,0
+1760591569201,429,/actions/Account.action-123,200,,Thread Group 1-1,text,true,,4093,612,1,1,https://petstore.octoperf.com/actions/Account.action?signonForm=,429,0,0
+1760591569630,865,SC3_Enter_Credintals,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-1,,true,,10512,2200,1,1,null,0,2018,0
+1760591570642,499,/actions/Account.action-127,200,,Thread Group 1-1,text,true,,5371,1588,1,1,https://petstore.octoperf.com/actions/Catalog.action,250,0,0
+1760591570642,250,/actions/Account.action-127-0,302,,Thread Group 1-1,,true,,230,888,1,1,https://petstore.octoperf.com/actions/Account.action,250,0,0
+1760591570893,248,/actions/Account.action-127-1,200,,Thread Group 1-1,text,true,,5141,700,1,1,https://petstore.octoperf.com/actions/Catalog.action,248,0,0
+1760591572147,366,/actions/Catalog.action-128,200,,Thread Group 1-1,text,true,,5141,612,1,1,https://petstore.octoperf.com/actions/Catalog.action,365,0,0
+1760591572513,286,SC4_CLick_on_category,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,3805,634,1,1,null,0,1006,0
+1760591573517,286,/actions/Catalog.action-129,200,,Thread Group 1-1,text,true,,3805,634,1,1,https://petstore.octoperf.com/actions/Catalog.action?viewCategory=&categoryId=REPTILES,286,0,0
+1760591573804,396,SC5_click_on_product,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4272,662,1,1,null,0,1017,0
+1760591574821,396,/actions/Catalog.action-130,200,,Thread Group 1-1,text,true,,4272,662,1,1,https://petstore.octoperf.com/actions/Catalog.action?viewProduct=&productId=RP-SN-01,395,0,0
+1760591575217,289,SC6_Click_on_Add_to_cart,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4816,665,1,1,null,0,1004,0
+1760591576220,289,/actions/Cart.action-131,200,,Thread Group 1-1,text,true,,4816,665,1,1,https://petstore.octoperf.com/actions/Cart.action?addItemToCart=&workingItemId=EST-12,289,0,0
+1760591576510,451,SC7_Click_on_Proceded_to_check_out,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,5537,644,1,1,null,0,1002,0
+1760591577511,451,/actions/Order.action-132,200,,Thread Group 1-1,text,true,,5537,644,1,1,https://petstore.octoperf.com/actions/Order.action?newOrderForm=,451,0,0
+1760591577963,330,SC8_Enter_Payment_details,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4644,1122,1,1,null,0,1002,0
+1760591578964,330,/actions/Order.action-133,200,,Thread Group 1-1,text,true,,4644,1122,1,1,https://petstore.octoperf.com/actions/Order.action,330,0,0
+1760591579295,356,SC9_Click_on_confirm,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,5348,621,1,1,null,0,1013,0
+1760591580308,356,/actions/Order.action-134,200,,Thread Group 1-1,text,true,,5348,621,1,1,https://petstore.octoperf.com/actions/Order.action?newOrder=&confirmed=true,350,0,0
+1760591580664,868,SC10_signout,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-1,,true,,10251,1878,1,1,null,0,2018,0
+1760591581670,591,/actions/Account.action-135,200,,Thread Group 1-1,text,true,,5278,1255,1,1,https://petstore.octoperf.com/actions/Catalog.action,261,0,0
+1760591581670,261,/actions/Account.action-135-0,302,,Thread Group 1-1,,true,,230,632,1,1,https://petstore.octoperf.com/actions/Account.action?signoff=,261,0,0
+1760591581932,329,/actions/Account.action-135-1,200,,Thread Group 1-1,text,true,,5048,623,1,1,https://petstore.octoperf.com/actions/Catalog.action,329,0,0
+1760591583273,277,/actions/Catalog.action-136,200,,Thread Group 1-1,text,true,,4973,623,1,1,https://petstore.octoperf.com/actions/Catalog.action,277,0,0
+1760591584555,0,Debug Sampler,200,OK,Thread Group 1-1,text,true,,1164,0,1,1,null,0,0,0
+1760591584558,382,SC1_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4973,530,1,1,null,0,1016,0
+1760591585574,382,/actions/Catalog.action-104,200,,Thread Group 1-1,text,true,,4973,530,1,1,https://petstore.octoperf.com/actions/Catalog.action,382,0,0
+1760591585957,435,SC2_Click on Sign In,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4097,612,1,1,null,0,1010,0
+1760591586967,435,/actions/Account.action-123,200,,Thread Group 1-1,text,true,,4097,612,1,1,https://petstore.octoperf.com/actions/Account.action?signonForm=,435,0,0
+1760591587402,1010,SC3_Enter_Credintals,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-1,,true,,10512,2200,1,1,null,0,2010,0
+1760591588403,750,/actions/Account.action-127,200,,Thread Group 1-1,text,true,,5371,1588,1,1,https://petstore.octoperf.com/actions/Catalog.action,410,0,0
+1760591588403,410,/actions/Account.action-127-0,302,,Thread Group 1-1,,true,,230,888,1,1,https://petstore.octoperf.com/actions/Account.action,410,0,0
+1760591588813,340,/actions/Account.action-127-1,200,,Thread Group 1-1,text,true,,5141,700,1,1,https://petstore.octoperf.com/actions/Catalog.action,340,0,0
+1760591590162,260,/actions/Catalog.action-128,200,,Thread Group 1-1,text,true,,5141,612,1,1,https://petstore.octoperf.com/actions/Catalog.action,260,0,0
+1760591590423,1010,SC4_CLick_on_category,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,3803,631,1,1,null,0,1065,690
+1760591591488,1010,/actions/Catalog.action-129,200,,Thread Group 1-1,text,true,,3803,631,1,1,https://petstore.octoperf.com/actions/Catalog.action?viewCategory=&categoryId=BIRDS,1010,0,690
+1760591592499,420,SC5_click_on_product,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,3957,662,1,1,null,0,1047,0
+1760591593546,420,/actions/Catalog.action-130,200,,Thread Group 1-1,text,true,,3957,662,1,1,https://petstore.octoperf.com/actions/Catalog.action?viewProduct=&productId=AV-SB-02,420,0,0
+1760591593967,427,SC6_Click_on_Add_to_cart,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4810,665,1,1,null,0,1005,0
+1760591594971,427,/actions/Cart.action-131,200,,Thread Group 1-1,text,true,,4810,665,1,1,https://petstore.octoperf.com/actions/Cart.action?addItemToCart=&workingItemId=EST-19,427,0,0
+1760591595399,313,SC7_Click_on_Proceded_to_check_out,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,5537,644,1,1,null,0,1003,0
+1760591596402,313,/actions/Order.action-132,200,,Thread Group 1-1,text,true,,5537,644,1,1,https://petstore.octoperf.com/actions/Order.action?newOrderForm=,308,0,0
+1760591596715,371,SC8_Enter_Payment_details,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4644,1122,1,1,null,0,1015,0
+1760591597730,371,/actions/Order.action-133,200,,Thread Group 1-1,text,true,,4644,1122,1,1,https://petstore.octoperf.com/actions/Order.action,370,0,0
+1760591598101,432,SC9_Click_on_confirm,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,5342,621,1,1,null,0,1007,0
+1760591599107,432,/actions/Order.action-134,200,,Thread Group 1-1,text,true,,5342,621,1,1,https://petstore.octoperf.com/actions/Order.action?newOrder=&confirmed=true,432,0,0
+1760591599539,861,SC10_signout,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-1,,true,,10251,1878,1,1,null,0,2016,0
+1760591600545,509,/actions/Account.action-135,200,,Thread Group 1-1,text,true,,5278,1255,1,1,https://petstore.octoperf.com/actions/Catalog.action,268,0,0
+1760591600545,268,/actions/Account.action-135-0,302,,Thread Group 1-1,,true,,230,632,1,1,https://petstore.octoperf.com/actions/Account.action?signoff=,268,0,0
+1760591600813,241,/actions/Account.action-135-1,200,,Thread Group 1-1,text,true,,5048,623,1,1,https://petstore.octoperf.com/actions/Catalog.action,241,0,0
+1760591602064,352,/actions/Catalog.action-136,200,,Thread Group 1-1,text,true,,4973,623,1,1,https://petstore.octoperf.com/actions/Catalog.action,352,0,0
+1760591603417,0,Debug Sampler,200,OK,Thread Group 1-1,text,true,,1161,0,1,1,null,0,0,0
+1760591603421,274,SC1_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4973,530,1,1,null,0,1005,0
+1760591604425,274,/actions/Catalog.action-104,200,,Thread Group 1-1,text,true,,4973,530,1,1,https://petstore.octoperf.com/actions/Catalog.action,274,0,0
+1760591604700,479,SC2_Click on Sign In,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4095,612,1,1,null,0,1003,0
+1760591605702,479,/actions/Account.action-123,200,,Thread Group 1-1,text,true,,4095,612,1,1,https://petstore.octoperf.com/actions/Account.action?signonForm=,479,0,0
+1760591606182,959,SC3_Enter_Credintals,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-1,,true,,10512,2200,1,1,null,0,2010,0
+1760591607191,666,/actions/Account.action-127,200,,Thread Group 1-1,text,true,,5371,1588,1,1,https://petstore.octoperf.com/actions/Catalog.action,344,0,0
+1760591607191,344,/actions/Account.action-127-0,302,,Thread Group 1-1,,true,,230,888,1,1,https://petstore.octoperf.com/actions/Account.action,344,0,0
+1760591607535,322,/actions/Account.action-127-1,200,,Thread Group 1-1,text,true,,5141,700,1,1,https://petstore.octoperf.com/actions/Catalog.action,322,0,0
+1760591608858,293,/actions/Catalog.action-128,200,,Thread Group 1-1,text,true,,5141,612,1,1,https://petstore.octoperf.com/actions/Catalog.action,293,0,0
+1760591609151,395,SC4_CLick_on_category,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4065,630,1,1,null,0,1047,0
+1760591610197,395,/actions/Catalog.action-129,200,,Thread Group 1-1,text,true,,4065,630,1,1,https://petstore.octoperf.com/actions/Catalog.action?viewCategory=&categoryId=FISH,395,0,0
+1760591610593,311,SC5_click_on_product,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,3963,662,1,1,null,0,1033,0
+1760591611626,311,/actions/Catalog.action-130,200,,Thread Group 1-1,text,true,,3963,662,1,1,https://petstore.octoperf.com/actions/Catalog.action?viewProduct=&productId=FI-SW-02,311,0,0
+1760591611937,357,SC6_Click_on_Add_to_cart,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4811,664,1,1,null,0,1002,0
+1760591612939,357,/actions/Cart.action-131,200,,Thread Group 1-1,text,true,,4811,664,1,1,https://petstore.octoperf.com/actions/Cart.action?addItemToCart=&workingItemId=EST-3,357,0,0
+1760591613296,274,SC7_Click_on_Proceded_to_check_out,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,5537,644,1,1,null,0,1013,0
+1760591614309,274,/actions/Order.action-132,200,,Thread Group 1-1,text,true,,5537,644,1,1,https://petstore.octoperf.com/actions/Order.action?newOrderForm=,274,0,0
+1760591614583,271,SC8_Enter_Payment_details,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4644,1122,1,1,null,0,1005,0
+1760591615588,271,/actions/Order.action-133,200,,Thread Group 1-1,text,true,,4644,1122,1,1,https://petstore.octoperf.com/actions/Order.action,269,0,0
+1760591615860,431,SC9_Click_on_confirm,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,5345,621,1,1,null,0,1005,0
+1760591616865,431,/actions/Order.action-134,200,,Thread Group 1-1,text,true,,5345,621,1,1,https://petstore.octoperf.com/actions/Order.action?newOrder=&confirmed=true,431,0,0
+1760591617296,1199,SC10_signout,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-1,,true,,10251,1878,1,1,null,0,2016,0
+1760591618301,762,/actions/Account.action-135,200,,Thread Group 1-1,text,true,,5278,1255,1,1,https://petstore.octoperf.com/actions/Catalog.action,450,0,0
+1760591618301,450,/actions/Account.action-135-0,302,,Thread Group 1-1,,true,,230,632,1,1,https://petstore.octoperf.com/actions/Account.action?signoff=,450,0,0
+1760591618752,311,/actions/Account.action-135-1,200,,Thread Group 1-1,text,true,,5048,623,1,1,https://petstore.octoperf.com/actions/Catalog.action,310,0,0
+1760591620073,437,/actions/Catalog.action-136,200,,Thread Group 1-1,text,true,,4973,623,1,1,https://petstore.octoperf.com/actions/Catalog.action,437,0,0
+1760591621517,0,Debug Sampler,200,OK,Thread Group 1-1,text,true,,1157,0,1,1,null,0,0,0
+1760591621517,390,SC1_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4973,530,1,1,null,0,1003,0
+1760591622520,390,/actions/Catalog.action-104,200,,Thread Group 1-1,text,true,,4973,530,1,1,https://petstore.octoperf.com/actions/Catalog.action,390,0,0
+1760591622910,416,SC2_Click on Sign In,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4093,612,1,1,null,0,1010,0
+1760591623921,416,/actions/Account.action-123,200,,Thread Group 1-1,text,true,,4093,612,1,1,https://petstore.octoperf.com/actions/Account.action?signonForm=,416,0,0
+1760591624338,1048,SC3_Enter_Credintals,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-1,,true,,10512,2200,1,1,null,0,2015,0
+1760591625342,601,/actions/Account.action-127,200,,Thread Group 1-1,text,true,,5371,1588,1,1,https://petstore.octoperf.com/actions/Catalog.action,272,0,0
+1760591625342,272,/actions/Account.action-127-0,302,,Thread Group 1-1,,true,,230,888,1,1,https://petstore.octoperf.com/actions/Account.action,272,0,0
+1760591625614,329,/actions/Account.action-127-1,200,,Thread Group 1-1,text,true,,5141,700,1,1,https://petstore.octoperf.com/actions/Catalog.action,329,0,0
+1760591626954,447,/actions/Catalog.action-128,200,,Thread Group 1-1,text,true,,5141,612,1,1,https://petstore.octoperf.com/actions/Catalog.action,447,0,0
+1760591627401,350,SC4_CLick_on_category,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4349,630,1,1,null,0,1069,0
+1760591628468,350,/actions/Catalog.action-129,200,,Thread Group 1-1,text,true,,4349,630,1,1,https://petstore.octoperf.com/actions/Catalog.action?viewCategory=&categoryId=DOGS,350,0,0
+1760591628819,425,SC5_click_on_product,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4263,662,1,1,null,0,1031,0
+1760591629850,425,/actions/Catalog.action-130,200,,Thread Group 1-1,text,true,,4263,662,1,1,https://petstore.octoperf.com/actions/Catalog.action?viewProduct=&productId=K9-CW-01,425,0,0
+1760591630275,622,SC6_Click_on_Add_to_cart,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4817,665,1,1,null,0,1015,0
+1760591631290,622,/actions/Cart.action-131,200,,Thread Group 1-1,text,true,,4817,665,1,1,https://petstore.octoperf.com/actions/Cart.action?addItemToCart=&workingItemId=EST-26,622,0,0
+1760591631912,286,SC7_Click_on_Proceded_to_check_out,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,5537,644,1,1,null,0,1015,0
+1760591632926,286,/actions/Order.action-132,200,,Thread Group 1-1,text,true,,5537,644,1,1,https://petstore.octoperf.com/actions/Order.action?newOrderForm=,285,0,0
+1760591633213,268,SC8_Enter_Payment_details,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4644,1122,1,1,null,0,1010,0
+1760591634223,268,/actions/Order.action-133,200,,Thread Group 1-1,text,true,,4644,1122,1,1,https://petstore.octoperf.com/actions/Order.action,268,0,0
+1760591634492,280,SC9_Click_on_confirm,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,5349,621,1,1,null,0,1017,0
+1760591635508,280,/actions/Order.action-134,200,,Thread Group 1-1,text,true,,5349,621,1,1,https://petstore.octoperf.com/actions/Order.action?newOrder=&confirmed=true,280,0,0
+1760591635789,772,SC10_signout,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-1,,true,,10251,1878,1,1,null,0,2012,0
+1760591636800,493,/actions/Account.action-135,200,,Thread Group 1-1,text,true,,5278,1255,1,1,https://petstore.octoperf.com/actions/Catalog.action,251,0,0
+1760591636800,251,/actions/Account.action-135-0,302,,Thread Group 1-1,,true,,230,632,1,1,https://petstore.octoperf.com/actions/Account.action?signoff=,251,0,0
+1760591637052,241,/actions/Account.action-135-1,200,,Thread Group 1-1,text,true,,5048,623,1,1,https://petstore.octoperf.com/actions/Catalog.action,241,0,0
+1760591638294,279,/actions/Catalog.action-136,200,,Thread Group 1-1,text,true,,4973,623,1,1,https://petstore.octoperf.com/actions/Catalog.action,279,0,0
+1760591639574,0,Debug Sampler,200,OK,Thread Group 1-1,text,true,,1160,0,1,1,null,0,0,0
+1760591639575,322,SC1_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4973,530,1,1,null,0,1015,0
+1760591640589,322,/actions/Catalog.action-104,200,,Thread Group 1-1,text,true,,4973,530,1,1,https://petstore.octoperf.com/actions/Catalog.action,317,0,0
+1760591640912,344,SC2_Click on Sign In,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4093,612,1,1,null,0,1002,0
+1760591641913,344,/actions/Account.action-123,200,,Thread Group 1-1,text,true,,4093,612,1,1,https://petstore.octoperf.com/actions/Account.action?signonForm=,344,0,0
+1760591642258,866,SC3_Enter_Credintals,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-1,,true,,10512,2200,1,1,null,0,2025,0
+1760591643269,591,/actions/Account.action-127,200,,Thread Group 1-1,text,true,,5371,1588,1,1,https://petstore.octoperf.com/actions/Catalog.action,269,0,0
+1760591643269,269,/actions/Account.action-127-0,302,,Thread Group 1-1,,true,,230,888,1,1,https://petstore.octoperf.com/actions/Account.action,269,0,0
+1760591643538,322,/actions/Account.action-127-1,200,,Thread Group 1-1,text,true,,5141,700,1,1,https://petstore.octoperf.com/actions/Catalog.action,322,0,0
+1760591644874,275,/actions/Catalog.action-128,200,,Thread Group 1-1,text,true,,5141,612,1,1,https://petstore.octoperf.com/actions/Catalog.action,275,0,0
+1760591645150,374,SC4_CLick_on_category,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,3805,634,1,1,null,0,1063,0
+1760591646212,374,/actions/Catalog.action-129,200,,Thread Group 1-1,text,true,,3805,634,1,1,https://petstore.octoperf.com/actions/Catalog.action?viewCategory=&categoryId=REPTILES,374,0,0
+1760591646587,346,SC5_click_on_product,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,3966,662,1,1,null,0,1086,0
+1760591647673,346,/actions/Catalog.action-130,200,,Thread Group 1-1,text,true,,3966,662,1,1,https://petstore.octoperf.com/actions/Catalog.action?viewProduct=&productId=RP-LI-02,346,0,0
+1760591648019,277,SC6_Click_on_Add_to_cart,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4812,665,1,1,null,0,1002,0
+1760591649019,277,/actions/Cart.action-131,200,,Thread Group 1-1,text,true,,4812,665,1,1,https://petstore.octoperf.com/actions/Cart.action?addItemToCart=&workingItemId=EST-13,277,0,0
+1760591649297,286,SC7_Click_on_Proceded_to_check_out,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,5537,644,1,1,null,0,1006,0
+1760591650302,286,/actions/Order.action-132,200,,Thread Group 1-1,text,true,,5537,644,1,1,https://petstore.octoperf.com/actions/Order.action?newOrderForm=,286,0,0
+1760591650589,1051,SC8_Enter_Payment_details,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4644,1122,1,1,null,0,1013,736
+1760591651602,1051,/actions/Order.action-133,200,,Thread Group 1-1,text,true,,4644,1122,1,1,https://petstore.octoperf.com/actions/Order.action,1050,0,736
+1760591652654,454,SC9_Click_on_confirm,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,5344,621,1,1,null,0,1005,0
+1760591653660,454,/actions/Order.action-134,200,,Thread Group 1-1,text,true,,5344,621,1,1,https://petstore.octoperf.com/actions/Order.action?newOrder=&confirmed=true,454,0,0
+1760591654115,825,SC10_signout,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-1,,true,,10251,1878,1,1,null,0,2015,0
+1760591655118,579,/actions/Account.action-135,200,,Thread Group 1-1,text,true,,5278,1255,1,1,https://petstore.octoperf.com/actions/Catalog.action,261,0,0
+1760591655118,261,/actions/Account.action-135-0,302,,Thread Group 1-1,,true,,230,632,1,1,https://petstore.octoperf.com/actions/Account.action?signoff=,261,0,0
+1760591655380,317,/actions/Account.action-135-1,200,,Thread Group 1-1,text,true,,5048,623,1,1,https://petstore.octoperf.com/actions/Catalog.action,317,0,0
+1760591656709,246,/actions/Catalog.action-136,200,,Thread Group 1-1,text,true,,4973,623,1,1,https://petstore.octoperf.com/actions/Catalog.action,246,0,0
+1760591657961,0,Debug Sampler,200,OK,Thread Group 1-1,text,true,,1164,0,1,1,null,0,0,0
+1760591657961,405,SC1_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4973,530,1,1,null,0,1011,0
+1760591658970,405,/actions/Catalog.action-104,200,,Thread Group 1-1,text,true,,4973,530,1,1,https://petstore.octoperf.com/actions/Catalog.action,405,0,0
+1760591659376,287,SC2_Click on Sign In,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4093,612,1,1,null,0,1001,0
+1760591660377,287,/actions/Account.action-123,200,,Thread Group 1-1,text,true,,4093,612,1,1,https://petstore.octoperf.com/actions/Account.action?signonForm=,287,0,0
+1760591660664,1173,SC3_Enter_Credintals,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-1,,true,,10512,2200,1,1,null,0,2020,0
+1760591661677,748,/actions/Account.action-127,200,,Thread Group 1-1,text,true,,5371,1588,1,1,https://petstore.octoperf.com/actions/Catalog.action,421,0,0
+1760591661677,421,/actions/Account.action-127-0,302,,Thread Group 1-1,,true,,230,888,1,1,https://petstore.octoperf.com/actions/Account.action,421,0,0
+1760591662098,327,/actions/Account.action-127-1,200,,Thread Group 1-1,text,true,,5141,700,1,1,https://petstore.octoperf.com/actions/Catalog.action,326,0,0
+1760591663433,425,/actions/Catalog.action-128,200,,Thread Group 1-1,text,true,,5141,612,1,1,https://petstore.octoperf.com/actions/Catalog.action,425,0,0
+1760591663858,278,SC4_CLick_on_category,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,3803,631,1,1,null,0,1090,0
+1760591664947,278,/actions/Catalog.action-129,200,,Thread Group 1-1,text,true,,3803,631,1,1,https://petstore.octoperf.com/actions/Catalog.action?viewCategory=&categoryId=BIRDS,278,0,0
+1760591665226,254,SC5_click_on_product,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,3974,662,1,1,null,0,1063,0
+1760591666289,254,/actions/Catalog.action-130,200,,Thread Group 1-1,text,true,,3974,662,1,1,https://petstore.octoperf.com/actions/Catalog.action?viewProduct=&productId=AV-CB-01,254,0,0
+1760591666544,267,SC6_Click_on_Add_to_cart,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4822,665,1,1,null,0,1002,0
+1760591667546,267,/actions/Cart.action-131,200,,Thread Group 1-1,text,true,,4822,665,1,1,https://petstore.octoperf.com/actions/Cart.action?addItemToCart=&workingItemId=EST-18,267,0,0
+1760591667813,276,SC7_Click_on_Proceded_to_check_out,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,5537,644,1,1,null,0,1011,0
+1760591668823,276,/actions/Order.action-132,200,,Thread Group 1-1,text,true,,5537,644,1,1,https://petstore.octoperf.com/actions/Order.action?newOrderForm=,276,0,0
+1760591669100,269,SC8_Enter_Payment_details,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4644,1122,1,1,null,0,1010,0
+1760591670110,269,/actions/Order.action-133,200,,Thread Group 1-1,text,true,,4644,1122,1,1,https://petstore.octoperf.com/actions/Order.action,267,0,0
+1760591670380,276,SC9_Click_on_confirm,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,5353,621,1,1,null,0,1006,0
+1760591671386,276,/actions/Order.action-134,200,,Thread Group 1-1,text,true,,5353,621,1,1,https://petstore.octoperf.com/actions/Order.action?newOrder=&confirmed=true,275,0,0
+1760591671662,787,SC10_signout,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-1,,true,,10251,1878,1,1,null,0,2020,0
+1760591672677,520,/actions/Account.action-135,200,,Thread Group 1-1,text,true,,5278,1255,1,1,https://petstore.octoperf.com/actions/Catalog.action,258,0,0
+1760591672677,258,/actions/Account.action-135-0,302,,Thread Group 1-1,,true,,230,632,1,1,https://petstore.octoperf.com/actions/Account.action?signoff=,258,0,0
+1760591672935,262,/actions/Account.action-135-1,200,,Thread Group 1-1,text,true,,5048,623,1,1,https://petstore.octoperf.com/actions/Catalog.action,261,0,0
+1760591674202,267,/actions/Catalog.action-136,200,,Thread Group 1-1,text,true,,4973,623,1,1,https://petstore.octoperf.com/actions/Catalog.action,267,0,0
+1760591675481,0,Debug Sampler,200,OK,Thread Group 1-1,text,true,,1161,0,1,1,null,0,0,0
+1760591675483,262,SC1_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4973,530,1,1,null,0,1014,0
+1760591676497,262,/actions/Catalog.action-104,200,,Thread Group 1-1,text,true,,4973,530,1,1,https://petstore.octoperf.com/actions/Catalog.action,262,0,0
+1760591676759,253,SC2_Click on Sign In,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4095,612,1,1,null,0,1010,0
+1760591677769,253,/actions/Account.action-123,200,,Thread Group 1-1,text,true,,4095,612,1,1,https://petstore.octoperf.com/actions/Account.action?signonForm=,253,0,0
+1760591678022,788,SC3_Enter_Credintals,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-1,,true,,10512,2200,1,1,null,0,2010,0
+1760591679023,537,/actions/Account.action-127,200,,Thread Group 1-1,text,true,,5371,1588,1,1,https://petstore.octoperf.com/actions/Catalog.action,272,0,0
+1760591679023,272,/actions/Account.action-127-0,302,,Thread Group 1-1,,true,,230,888,1,1,https://petstore.octoperf.com/actions/Account.action,272,0,0
+1760591679295,265,/actions/Account.action-127-1,200,,Thread Group 1-1,text,true,,5141,700,1,1,https://petstore.octoperf.com/actions/Catalog.action,265,0,0
+1760591680569,251,/actions/Catalog.action-128,200,,Thread Group 1-1,text,true,,5141,612,1,1,https://petstore.octoperf.com/actions/Catalog.action,250,0,0
+1760591680820,262,SC4_CLick_on_category,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4065,630,1,1,null,0,1038,0
+1760591681858,262,/actions/Catalog.action-129,200,,Thread Group 1-1,text,true,,4065,630,1,1,https://petstore.octoperf.com/actions/Catalog.action?viewCategory=&categoryId=FISH,262,0,0
+1760591682120,258,SC5_click_on_product,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,3963,662,1,1,null,0,1077,0
+1760591683197,258,/actions/Catalog.action-130,200,,Thread Group 1-1,text,true,,3963,662,1,1,https://petstore.octoperf.com/actions/Catalog.action?viewProduct=&productId=FI-SW-02,258,0,0
+1760591683455,250,SC6_Click_on_Add_to_cart,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4811,664,1,1,null,0,1009,0
+1760591684464,250,/actions/Cart.action-131,200,,Thread Group 1-1,text,true,,4811,664,1,1,https://petstore.octoperf.com/actions/Cart.action?addItemToCart=&workingItemId=EST-3,250,0,0
+1760591684714,268,SC7_Click_on_Proceded_to_check_out,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,5537,644,1,1,null,0,1001,0
+1760591685715,268,/actions/Order.action-132,200,,Thread Group 1-1,text,true,,5537,644,1,1,https://petstore.octoperf.com/actions/Order.action?newOrderForm=,268,0,0
+1760591685983,274,SC8_Enter_Payment_details,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4644,1122,1,1,null,0,1006,0
+1760591686989,274,/actions/Order.action-133,200,,Thread Group 1-1,text,true,,4644,1122,1,1,https://petstore.octoperf.com/actions/Order.action,273,0,0
+1760591687263,264,SC9_Click_on_confirm,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,5345,621,1,1,null,0,1014,0
+1760591688277,264,/actions/Order.action-134,200,,Thread Group 1-1,text,true,,5345,621,1,1,https://petstore.octoperf.com/actions/Order.action?newOrder=&confirmed=true,264,0,0
+1760591688541,816,SC10_signout,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-1,,true,,10251,1878,1,1,null,0,2012,0
+1760591689544,557,/actions/Account.action-135,200,,Thread Group 1-1,text,true,,5278,1255,1,1,https://petstore.octoperf.com/actions/Catalog.action,280,0,0
+1760591689544,280,/actions/Account.action-135-0,302,,Thread Group 1-1,,true,,230,632,1,1,https://petstore.octoperf.com/actions/Account.action?signoff=,280,0,0
+1760591689825,276,/actions/Account.action-135-1,200,,Thread Group 1-1,text,true,,5048,623,1,1,https://petstore.octoperf.com/actions/Catalog.action,276,0,0
+1760591691109,259,/actions/Catalog.action-136,200,,Thread Group 1-1,text,true,,4973,623,1,1,https://petstore.octoperf.com/actions/Catalog.action,258,0,0
+1760591692375,0,Debug Sampler,200,OK,Thread Group 1-1,text,true,,1157,0,1,1,null,0,0,0
+1760591692376,271,SC1_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4973,530,1,1,null,0,1016,0
+1760591693392,271,/actions/Catalog.action-104,200,,Thread Group 1-1,text,true,,4973,530,1,1,https://petstore.octoperf.com/actions/Catalog.action,271,0,0
+1760591693663,274,SC2_Click on Sign In,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4095,612,1,1,null,0,1003,0
+1760591694666,274,/actions/Account.action-123,200,,Thread Group 1-1,text,true,,4095,612,1,1,https://petstore.octoperf.com/actions/Account.action?signonForm=,274,0,0
+1760591694940,772,SC3_Enter_Credintals,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-1,,true,,10512,2200,1,1,null,0,2006,0
+1760591695942,519,/actions/Account.action-127,200,,Thread Group 1-1,text,true,,5371,1588,1,1,https://petstore.octoperf.com/actions/Catalog.action,251,0,0
+1760591695942,251,/actions/Account.action-127-0,302,,Thread Group 1-1,,true,,230,888,1,1,https://petstore.octoperf.com/actions/Account.action,251,0,0
+1760591696193,268,/actions/Account.action-127-1,200,,Thread Group 1-1,text,true,,5141,700,1,1,https://petstore.octoperf.com/actions/Catalog.action,266,0,0
+1760591697465,253,/actions/Catalog.action-128,200,,Thread Group 1-1,text,true,,5141,612,1,1,https://petstore.octoperf.com/actions/Catalog.action,253,0,0
+1760591697718,261,SC4_CLick_on_category,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4349,630,1,1,null,0,1097,0
+1760591698814,261,/actions/Catalog.action-129,200,,Thread Group 1-1,text,true,,4349,630,1,1,https://petstore.octoperf.com/actions/Catalog.action?viewCategory=&categoryId=DOGS,261,0,0
+1760591699076,249,SC5_click_on_product,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4275,662,1,1,null,0,1056,0
+1760591700132,249,/actions/Catalog.action-130,200,,Thread Group 1-1,text,true,,4275,662,1,1,https://petstore.octoperf.com/actions/Catalog.action?viewProduct=&productId=K9-DL-01,249,0,0
+1760591700381,275,SC6_Click_on_Add_to_cart,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4819,664,1,1,null,0,1004,0
+1760591701385,275,/actions/Cart.action-131,200,,Thread Group 1-1,text,true,,4819,664,1,1,https://petstore.octoperf.com/actions/Cart.action?addItemToCart=&workingItemId=EST-9,274,0,0
+1760591701660,266,SC7_Click_on_Proceded_to_check_out,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,5537,644,1,1,null,0,1014,0
+1760591702674,266,/actions/Order.action-132,200,,Thread Group 1-1,text,true,,5537,644,1,1,https://petstore.octoperf.com/actions/Order.action?newOrderForm=,266,0,0
+1760591702941,278,SC8_Enter_Payment_details,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4644,1122,1,1,null,0,1002,0
+1760591703943,278,/actions/Order.action-133,200,,Thread Group 1-1,text,true,,4644,1122,1,1,https://petstore.octoperf.com/actions/Order.action,278,0,0
+1760591704222,269,SC9_Click_on_confirm,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,5353,621,1,1,null,0,1009,0
+1760591705231,269,/actions/Order.action-134,200,,Thread Group 1-1,text,true,,5353,621,1,1,https://petstore.octoperf.com/actions/Order.action?newOrder=&confirmed=true,269,0,0
+1760591705500,776,SC10_signout,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-1,,true,,10251,1878,1,1,null,0,2024,0
+1760591706514,516,/actions/Account.action-135,200,,Thread Group 1-1,text,true,,5278,1255,1,1,https://petstore.octoperf.com/actions/Catalog.action,261,0,0
+1760591706514,261,/actions/Account.action-135-0,302,,Thread Group 1-1,,true,,230,632,1,1,https://petstore.octoperf.com/actions/Account.action?signoff=,261,0,0
+1760591706775,255,/actions/Account.action-135-1,200,,Thread Group 1-1,text,true,,5048,623,1,1,https://petstore.octoperf.com/actions/Catalog.action,255,0,0
+1760591708039,260,/actions/Catalog.action-136,200,,Thread Group 1-1,text,true,,4973,623,1,1,https://petstore.octoperf.com/actions/Catalog.action,260,0,0
+1760591709311,0,Debug Sampler,200,OK,Thread Group 1-1,text,true,,1157,0,1,1,null,0,0,0
